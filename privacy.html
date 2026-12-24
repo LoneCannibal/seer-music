@@ -12,11 +12,12 @@
 <header><a href="./"><img src="icon.svg" alt="">Seer Music</a></header>
 <main>
 <h1>Privacy policy</h1>
-<p class="date">In effect from 25 December 2026</p>
-<p>This policy covers Seer Music, an Android widget for YouTube Music (<code>dev.musicwidget.m</code>), made by one person. In short: what Seer Music reads stays on your phone, and the developer never receives any of it.</p>
+<p class="date">In effect from 25 December 2026, version 0.3 of the app</p>
+<p>This policy covers Seer Music, an Android widget for YouTube Music (<code>dev.musicwidget.m</code>), made by one person. In short: what Seer Music reads stays on your phone, apart from what you search for and, if you want lyrics, the playing song’s name. The developer never receives any of it.</p>
 <h2>What Seer Music reads</h2>
 <p><strong>From the YouTube Music app on your phone:</strong> the current song with its cover and position, what comes next, and whether shuffle, repeat or a thumb is on. Android only allows this with notification access. Seer Music tells Android to hand over no notifications, so it doesn’t receive them.</p>
 <p><strong>From your Google account, only if you sign in:</strong> Seer Music uses YouTube API Services to read the names, covers and songs of your playlists. It asks for one permission, to view your YouTube account (<code>youtube.readonly</code>), and can’t change anything there. You sign in on Google’s own page, so Seer Music never sees your password.</p>
+<p><strong>What you type into its search:</strong> when you press the search key, the words are sent to YouTube’s search. What you type before that stays on your phone and is matched against your own playlists. So that this finds all your songs, Seer Music reads your playlists about once a day when you use the search.</p>
 <h2>What it uses this for</h2>
 <p>Only to show your music on the widget and to start what you tap. If you start a radio from a song Seer Music knows only by name, it sends the title and artist to YouTube’s search to find it.</p>
 <h2>Where it is kept, and for how long</h2>
@@ -25,12 +26,16 @@
 <li>The songs it has seen in your playlists, so that it can recognise them. It stops using each one after 28 days unless it sees it again.</li>
 <li>What the widget last showed: the current song, your playlists, a list of songs and their covers. This is replaced as you use the widget. After 28 days without being loaded again, all of it is due for deletion except the last song and its cover, which stay so that you can go on with it.</li>
 <li>Songs you added to the queue, until they have played. If you don’t change that list for 12 hours, they are no longer used.</li>
-<li>Whether you are signed in, and how far you got in the setup.</li>
+<li>The words you searched for last and what was found, for 12 hours.</li>
+<li>Lyrics, if you turned them on (see below): for 28 days, or 3 days if none were found, at most 200 songs.</li>
+<li>Whether you are signed in, whether lyrics are on, how many searches you made today, and how far you got in the setup.</li>
 </ul>
-<p>While the widget is on your home screen, Seer Music checks about once a day and deletes what is due. So what comes from your Google account is gone after 30 days at most, and songs you added usually within a day and a half. If you take the widget off your home screen but keep the app, this daily check stops. Tap Disconnect or uninstall Seer Music to delete the rest.</p>
+<p>While the widget is on your home screen, Seer Music checks about once a day and deletes what is due. So what comes from your Google account is gone after 30 days at most, and songs you added usually within a day and a half. When you take the last widget off your home screen, your playlists and songs are deleted at once. Lyrics stay until you disconnect, turn them off or uninstall.</p>
 <p>Disconnecting or uninstalling deletes what came from YouTube Music and your Google account, as described below.</p>
+<h2>Lyrics</h2>
+<p>Lyrics are off until you turn them on, on the widget or in the app. They come from <a href="https://lrclib.net">LRCLIB</a>, a free collection run by others. While the lyrics page is open, Seer Music sends LRCLIB the title, artist, album and length of the playing song, and LRCLIB sees your phone’s internet address. Seer Music sends it nothing from your Google account and no name or identifier of yours. LRCLIB handles this under <a href="https://lrclib.net/privacy">its own privacy policy</a>. Turn lyrics off in the app’s settings, which also deletes the stored ones.</p>
 <h2>Who else receives it</h2>
-<p>Nobody. Seer Music has no server, ads, analytics, tracking or cookies, and nothing is sold or shared. It only connects to Google and YouTube, to sign you in, read your playlists, search for a song and load covers. Google handles those requests under <a href="https://policies.google.com/privacy">Google’s privacy policy</a>. Google Play also gives the developer general figures about installs and crashes, under the same policy.</p>
+<p>Seer Music has no server, ads, analytics, tracking or cookies, and nothing is sold. It connects to Google and YouTube, to sign you in, read your playlists, search for songs and load covers, and to LRCLIB only if you turned lyrics on. Google handles those requests under <a href="https://policies.google.com/privacy">Google’s privacy policy</a>. Google Play also gives the developer general figures about installs and crashes, under the same policy.</p>
 <p>Seer Music’s use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 <h2>How to delete it</h2>
 <ul>
