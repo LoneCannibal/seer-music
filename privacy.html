@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy: Seer Music</title>
+<meta name="description" content="What the Seer Music widget reads, where it keeps it and how to delete it.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a href="./"><img src="icon.svg" alt="">Seer Music</a></header>
+<main>
+<h1>Privacy policy</h1>
+<p class="date">In effect from 24 December 2026</p>
+<p>This policy covers Seer Music, an Android widget for YouTube Music (<code>dev.musicwidget.m</code>), made by one person. In short: what Seer Music reads stays on your phone, and the developer never receives any of it.</p>
+<h2>What Seer Music reads</h2>
+<p><strong>From the YouTube Music app on your phone:</strong> the current song with its cover and position, what comes next, and whether shuffle, repeat or a thumb is on. Android only allows this with notification access. Seer Music tells Android to hand over no notifications, so it doesn’t receive them.</p>
+<p><strong>From your Google account, only if you sign in:</strong> Seer Music uses YouTube API Services to read the names, covers and songs of your playlists. It asks for one permission, to view your YouTube account (<code>youtube.readonly</code>), and can’t change anything there. You sign in on Google’s own page, so Seer Music never sees your password.</p>
+<h2>What it uses this for</h2>
+<p>Only to show your music on the widget and to start what you tap. If you start a radio from a song Seer Music knows only by name, it sends the title and artist to YouTube’s search to find it.</p>
+<h2>Where it is kept, and for how long</h2>
+<p>Only in Seer Music’s own storage on your phone:</p>
+<ul>
+<li>The songs it has seen in your playlists, so that it can recognise them. It stops using each one after 29 days unless it sees it again.</li>
+<li>What the widget last showed: the current song, your playlists, a list of songs and their covers. This is replaced as you use the widget.</li>
+<li>Songs you added to the queue, until they have played or for 12 hours at most.</li>
+<li>Whether you are signed in, and how far you got in the setup.</li>
+</ul>
+<p>Disconnecting or uninstalling deletes what came from YouTube Music and your Google account, as described below.</p>
+<h2>Who else receives it</h2>
+<p>Nobody. Seer Music has no server, ads, analytics, tracking or cookies, and nothing is sold or shared. It only connects to Google and YouTube, to sign you in, read your playlists, search for a song and load covers. Google handles those requests under <a href="https://policies.google.com/privacy">Google’s privacy policy</a>. Google Play also gives the developer general figures about installs and crashes, under the same policy.</p>
+<p>Seer Music’s use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<h2>How to delete it</h2>
+<ul>
+<li>Tap <strong>Disconnect</strong> in Seer Music. This deletes what it stored from YouTube Music and your Google account, and withdraws its permission at Google if you’re online.</li>
+<li>Or uninstall Seer Music, which deletes everything it stored on your phone.</li>
+<li>You can also withdraw the permission yourself in your <a href="https://security.google.com/settings/security/permissions">Google security settings</a>.</li>
+</ul>
+<h2>Security</h2>
+<p>All connections are encrypted. Android keeps other apps out of Seer Music’s storage, and its data is left out of phone backups to Google.</p>
+<h2>Children</h2>
+<p>Seer Music isn’t made for children. You need a Google account of your own to sign in.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new version appears on this page with a new date.</p>
+<h2>Contact</h2>
+<p>Write to the support address Google shows when you tap the name Seer Music on the sign-in page, or <a href="https://github.com/LoneCannibal/seer-music/issues">open an issue on GitHub</a>. Issues are public, so please leave out anything personal.</p>
+</main>
+<footer>
+<p><a href="./">Home</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms</a></p>
+<p>Seer Music isn’t made, checked or supported by YouTube or Google.</p>
+</footer>
+</body>
+</html>
